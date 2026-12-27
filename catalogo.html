@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo e Simulador | ChocoTasty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="ch-body">
+    <header class="ch-header">
+      <nav class="ch-container ch-nav" aria-label="Navegação principal">
+        <ul class="ch-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+        </ul>
+
+        <a href="index.html" class="ch-logo" aria-label="ChocoTasty Home">
+          <span class="ch-logo-text">CHOCOTASTY</span>
+        </a>
+
+        <ul class="ch-menu">
+          <li>
+            <a href="origens.html" class="ch-link-origens-muted">Origens</a>
+          </li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="ch-catalog-hero">
+        <div class="ch-container">
+          <span class="ch-eyebrow">Pastilhas de 5g · Chocolate Nobre</span>
+          <h1 class="ch-catalog-h1">Catálogo &amp; Simulador</h1>
+          <p class="ch-catalog-lead">
+            Escolha a linha, ajuste as quantidades de 50 em 50 e veja uma
+            estimativa do seu pedido antes de enviar para o nosso WhatsApp.
+          </p>
+        </div>
+      </section>
+
+      <section class="ch-products">
+        <div class="ch-container">
+          <h2 class="ch-section-title">Coleção Tradicional</h2>
+          <div class="ch-product-grid">
+            <article class="ch-product-card">
+              <div class="ch-product-img">
+                <img
+                  src="tradicional-pires.jpeg"
+                  alt="Chocolate ao leite tradicional"
+                />
+              </div>
+              <h3>Ao Leite</h3>
+              <p>Chocolate nobre cremoso. Também disponível com crocante, praliné de nuts ou café.</p>
+              <p class="ch-price">A partir de R$ 1,75 / un.</p>
+            </article>
+
+            <article class="ch-product-card">
+              <div class="ch-product-img">
+                <img
+                  src="tradicional-caneca.jpeg"
+                  alt="Chocolate meio amargo tradicional"
+                />
+              </div>
+              <h3>Meio Amargo</h3>
+              <p>Equilíbrio entre doçura e intensidade. Opções com crocante, nuts ou café.</p>
+              <p class="ch-price">A partir de R$ 1,75 / un.</p>
+            </article>
+
+            <article class="ch-product-card">
+              <div class="ch-product-img">
+                <img
+                  src="personalizado-agradecimento.jpeg"
+                  alt="Chocolate branco tradicional"
+                />
+              </div>
+              <h3>Branco</h3>
+              <p>Textura aveludada. Também pode receber inclusões como crocante ou nuts.</p>
+              <p class="ch-price">A partir de R$ 1,75 / un.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="simulador" class="ch-simulator-section">
+        <div class="ch-container">
+          <div class="ch-sim-header">
+            <span class="ch-eyebrow">Simulação Rápida</span>
+            <h2 class="ch-section-title" style="margin-bottom: 12px;">
+              Simule seu Orçamento
+            </h2>
+            <p class="ch-sim-note">
+              Valores de referência (nov/dez 2026). Preço único por linha, sem
+              variação por sabor. Frete/entrega calculado à parte.
+            </p>
+          </div>
+
+          <div class="ch-sim-layout">
+            <div class="ch-sim-controls">
+              <div class="ch-sim-card">
+                <div class="ch-sim-card-top">
+                  <div>
+                    <h3>Linha Tradicional</h3>
+                    <p>Mín. 50 un. (ou 100 un. de cada se combinar sabores)</p>
+                  </div>
+                  <span class="ch-badge" id="trad-badge">0 un.</span>
+                </div>
+
+                <div class="ch-flavor-grid">
+                  <div class="ch-flavor-row">
+                    <label for="trad-ao-leite">Ao Leite</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-ao-leite" data-step="-50" aria-label="Diminuir Ao Leite">−</button>
+                      <input type="number" id="trad-ao-leite" data-line="tradicional" data-label="Ao Leite" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-ao-leite" data-step="50" aria-label="Aumentar Ao Leite">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="trad-meio-amargo">Meio Amargo</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-meio-amargo" data-step="-50" aria-label="Diminuir Meio Amargo">−</button>
+                      <input type="number" id="trad-meio-amargo" data-line="tradicional" data-label="Meio Amargo" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-meio-amargo" data-step="50" aria-label="Aumentar Meio Amargo">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="trad-branco">Branco</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-branco" data-step="-50" aria-label="Diminuir Branco">−</button>
+                      <input type="number" id="trad-branco" data-line="tradicional" data-label="Branco" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-branco" data-step="50" aria-label="Aumentar Branco">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="trad-crocante">Crocante</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-crocante" data-step="-50" aria-label="Diminuir Crocante">−</button>
+                      <input type="number" id="trad-crocante" data-line="tradicional" data-label="Crocante" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-crocante" data-step="50" aria-label="Aumentar Crocante">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="trad-praline">Praliné de Nuts</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-praline" data-step="-50" aria-label="Diminuir Praliné de Nuts">−</button>
+                      <input type="number" id="trad-praline" data-line="tradicional" data-label="Praliné de Nuts" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-praline" data-step="50" aria-label="Aumentar Praliné de Nuts">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="trad-cafe">Café</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="trad-cafe" data-step="-50" aria-label="Diminuir Café">−</button>
+                      <input type="number" id="trad-cafe" data-line="tradicional" data-label="Café" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="trad-cafe" data-step="50" aria-label="Aumentar Café">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ch-line-feedback" id="trad-feedback"></div>
+              </div>
+
+              <div class="ch-sim-card">
+                <div class="ch-sim-card-top">
+                  <div>
+                    <h3>Linha 70% Cacau</h3>
+                    <p>Tabela à parte · Mín. 200 un. na linha</p>
+                  </div>
+                  <span class="ch-badge" id="c70-badge">0 un.</span>
+                </div>
+
+                <div class="ch-flavor-grid">
+                  <div class="ch-flavor-row">
+                    <label for="c70-puro">70% Puro</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="c70-puro" data-step="-50" aria-label="Diminuir 70% Puro">−</button>
+                      <input type="number" id="c70-puro" data-line="cacau70" data-label="70% Puro" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="c70-puro" data-step="50" aria-label="Aumentar 70% Puro">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="c70-crocante">70% Crocante</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="c70-crocante" data-step="-50" aria-label="Diminuir 70% Crocante">−</button>
+                      <input type="number" id="c70-crocante" data-line="cacau70" data-label="70% Crocante" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="c70-crocante" data-step="50" aria-label="Aumentar 70% Crocante">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="c70-cafe">70% Café</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="c70-cafe" data-step="-50" aria-label="Diminuir 70% Café">−</button>
+                      <input type="number" id="c70-cafe" data-line="cacau70" data-label="70% Café" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="c70-cafe" data-step="50" aria-label="Aumentar 70% Café">+</button>
+                    </div>
+                  </div>
+
+                  <div class="ch-flavor-row">
+                    <label for="c70-nibs">70% Nibs de Cacau</label>
+                    <div class="ch-stepper">
+                      <button type="button" data-target="c70-nibs" data-step="-50" aria-label="Diminuir 70% Nibs">−</button>
+                      <input type="number" id="c70-nibs" data-line="cacau70" data-label="70% Nibs de Cacau" value="0" min="0" step="50" readonly />
+                      <button type="button" data-target="c70-nibs" data-step="50" aria-label="Aumentar 70% Nibs">+</button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="ch-line-feedback" id="c70-feedback"></div>
+              </div>
+            </div>
+
+            <aside class="ch-sim-summary" aria-live="polite">
+              <h3>Resumo da Simulação</h3>
+
+              <div class="ch-summary-block" id="summary-items">
+                <p class="ch-summary-empty">
+                  Selecione as quantidades ao lado para ver a estimativa.
+                </p>
+              </div>
+
+              <div class="ch-summary-totals">
+                <div class="ch-total-row">
+                  <span>Total de unidades</span>
+                  <strong id="summary-qty">0 un.</strong>
+                </div>
+                <div class="ch-total-row ch-total-main">
+                  <span>Estimativa</span>
+                  <strong id="summary-total">A partir de R$ 0,00</strong>
+                </div>
+                <div class="ch-total-row ch-total-sub">
+                  <span>Sinal (50% no pedido)</span>
+                  <strong id="summary-signal">R$ 0,00</strong>
+                </div>
+              </div>
+
+              <label class="ch-summary-obs-label" for="cliente-nome">
+  Seu nome ou empresa *
+</label>
+              <input
+  type="text"
+  id="cliente-nome"
+  class="ch-summary-input"
+  placeholder="Ex.: Maria / Evento Corporativo"
+/>
+<p class="ch-field-error" id="cliente-nome-error" aria-live="polite"></p>
+
+<a
+  href="#"
+  id="whatsapp-btn"
+  class="ch-btn ch-btn-dark ch-btn-full is-disabled"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  Enviar Orçamento no WhatsApp
+</a>
+
+              <p class="ch-summary-disclaimer">
+                * Prazo de até 15 dias úteis após aprovação da arte e
+                confirmação do sinal de 50%. Os valores são uma simulação básica
+                e podem sofrer alterações conforme disponibilidade dos insumos e
+                personalização.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="ch-footer">
+      <div class="ch-container ch-footer-inner">
+        <p>© 2026 CHOCOTASTY — CACAO &amp; CO. · RIO DE JANEIRO</p>
+        <nav class="ch-footer-links" aria-label="Links secundários">
+          <a href="contato.html">WhatsApp (21) 99419-3227</a>
+          <a href="origens.html" class="ch-link-origens-muted">
+            Origens (em pausa)
+          </a>
+        </nav>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
